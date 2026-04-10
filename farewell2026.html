@@ -9,16 +9,16 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --gold: #C9A84C;
-    --gold-light: #F0D080;
-    --gold-dark: #8B6914;
-    --gold-dim: rgba(201,168,76,0.18);
-    --bg: #080808;
-    --bg2: #101010;
-    --bg3: #181510;
-    --border: #2A2A2A;
-    --text: #E8D5A3;
-    --text-dim: rgba(232,213,163,0.45);
+    --gold: #F2C94C;
+    --gold-light: #FFE07A;
+    --gold-dark: #C8961A;
+    --gold-dim: rgba(242,201,76,0.2);
+    --bg: #060606;
+    --bg2: #0E0E0E;
+    --bg3: #1C1600;
+    --border: #3D3520;
+    --text: #FFFFFF;
+    --text-dim: rgba(255,255,255,0.75);
   }
 
   html { scroll-behavior: smooth; }
@@ -60,7 +60,7 @@
     font-family: 'Cinzel', serif;
     font-size: 10px;
     letter-spacing: 5px;
-    color: rgba(201,168,76,0.6);
+    color: rgba(242,201,76,0.85);
     margin-bottom: 18px;
     text-transform: uppercase;
   }
@@ -74,7 +74,7 @@
     -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
     line-height: 1.2; margin-bottom: 10px;
   }
-  .hero p { color: var(--text-dim); font-size: 1rem; font-style: italic; letter-spacing: 1px; }
+  .hero p { color: rgba(255,255,255,0.8); font-size: 1rem; font-style: italic; letter-spacing: 1px; font-weight: 500; }
 
   /* ── DIVIDER ── */
   .divider { display: flex; align-items: center; gap: 12px; margin: 28px 0; }
@@ -86,10 +86,10 @@
   .tab {
     flex: 1; padding: 13px 8px; background: transparent; border: none; cursor: pointer;
     font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
-    color: rgba(201,168,76,0.35); transition: all 0.3s;
+    color: rgba(242,201,76,0.55); transition: all 0.3s; font-weight: 600;
   }
   .tab + .tab { border-left: 1px solid var(--border); }
-  .tab.active { background: var(--bg3); color: var(--gold); border-bottom: 2px solid var(--gold); }
+  .tab.active { background: var(--bg3); color: var(--gold-light); border-bottom: 2px solid var(--gold-light); text-shadow: 0 0 8px rgba(242,201,76,0.4); }
   .tab:hover:not(.active) { background: #141414; color: rgba(201,168,76,0.65); }
 
   /* ── FORM SECTIONS ── */
@@ -100,21 +100,21 @@
   /* ── FIELD ── */
   .field { margin-bottom: 22px; }
   .field label {
-    display: block; font-family: 'Cinzel', serif; font-size: 9px;
-    letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px;
+    display: block; font-family: 'Cinzel', serif; font-size: 11px;
+    letter-spacing: 3px; text-transform: uppercase; color: var(--gold-light); margin-bottom: 8px; font-weight: 600;
   }
   .field input, .field select, .field textarea {
-    width: 100%; background: #0D0D0D; border: 1px solid var(--border); border-radius: 3px;
-    padding: 12px 14px; color: var(--text); font-family: 'Cormorant Garamond', serif;
-    font-size: 15px; outline: none; transition: border-color 0.3s, background 0.3s;
-    -webkit-appearance: none; appearance: none;
+    width: 100%; background: #111008; border: 1px solid var(--border); border-radius: 3px;
+    padding: 13px 15px; color: #FFFFFF; font-family: 'Cinzel', serif;
+    font-size: 14px; font-weight: 600; outline: none; transition: border-color 0.3s, background 0.3s;
+    -webkit-appearance: none; appearance: none; letter-spacing: 0.5px;
   }
-  .field input::placeholder, .field textarea::placeholder { color: rgba(201,168,76,0.18); }
+  .field input::placeholder, .field textarea::placeholder { color: rgba(242,201,76,0.35); font-weight: 400; }
   .field input:focus, .field select:focus, .field textarea:focus {
-    border-color: var(--gold); background: #12100A;
+    border-color: var(--gold-light); background: #1C1600; box-shadow: 0 0 0 2px rgba(242,201,76,0.15);
   }
   .field select { cursor: pointer; }
-  .field select option { background: #111; color: var(--text); }
+  .field select option { background: #111008; color: #FFFFFF; font-weight: 600; }
   .field textarea { resize: vertical; min-height: 100px; line-height: 1.6; }
 
   .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -122,18 +122,18 @@
   /* ── PILLS ── */
   .pills { display: flex; gap: 8px; flex-wrap: wrap; }
   .pill {
-    padding: 8px 16px; border: 1px solid var(--border); border-radius: 2px;
-    cursor: pointer; font-family: 'Cormorant Garamond', serif; font-size: 14px;
-    color: rgba(201,168,76,0.4); transition: all 0.2s; user-select: none;
+    padding: 9px 18px; border: 1px solid #4A4020; border-radius: 2px;
+    cursor: pointer; font-family: 'Cinzel', serif; font-size: 12px;
+    color: rgba(242,201,76,0.65); transition: all 0.2s; user-select: none; letter-spacing: 1px; font-weight: 600;
   }
-  .pill.on, .pill:hover { border-color: var(--gold); background: #1A1400; color: var(--gold); }
+  .pill.on, .pill:hover { border-color: var(--gold-light); background: #2A1E00; color: #FFE07A; box-shadow: 0 0 8px rgba(242,201,76,0.2); }
 
   /* ── SUBMIT ── */
   .submit-btn {
     width: 100%; padding: 16px; margin-top: 8px;
     background: #120F00; border: 1px solid var(--gold); border-radius: 3px;
-    cursor: pointer; font-family: 'Cinzel', serif; font-size: 11px;
-    letter-spacing: 4px; text-transform: uppercase; color: var(--gold);
+    cursor: pointer; font-family: 'Cinzel', serif; font-size: 12px;
+    letter-spacing: 4px; text-transform: uppercase; color: var(--gold-light); font-weight: 600;
     transition: all 0.35s; position: relative; overflow: hidden;
   }
   .submit-btn::after {
@@ -337,9 +337,7 @@
     <div class="field">
       <label>Dietary Preference</label>
       <div class="pills" id="p-diet">
-        <div class="pill on" onclick="pick(this)">Vegetarian</div>
-        <div class="pill" onclick="pick(this)">Non-Vegetarian</div>
-        <div class="pill" onclick="pick(this)">Jain</div>
+        <div class="pill on" onclick="pick(this)">Vegetarian ✓</div>
       </div>
     </div>
     <div class="field">
